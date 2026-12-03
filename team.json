@@ -1,12 +1,18 @@
 {
-    "owner": [
-        "1457893719121596619"
-    ],
-    "admin": [],
-    "highlight": {
-        "1175929296519446549": {
-            "ar": "افضل خوي",
-            "en": "Best friend"
-        }
+  "badges": {
+    "Owner": {
+      "1457893719121596619": {
+        "ar": "مالك SaifCord",
+        "en": "SaifCord Owner"
+      }
+    },
+    "admin": {},
+    "user": {},
+    "Highlight": {
+      "1175929296519446549": {
+        "ar": "افضل خوي",
+        "en": "Best friend"
+      }
     }
+  }
 }
